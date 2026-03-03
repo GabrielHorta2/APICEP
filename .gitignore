@@ -1,0 +1,7 @@
+# Ignorar pastas de compilação do C#
+[Bb]in/
+[Oo]bj/
+
+# Ignorar pastas de configuração do Visual Studio / VS Code
+.vs/
+*.user
